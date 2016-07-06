@@ -6,6 +6,6 @@ In order to diagnose parser failures the FORTRAN parser can be run in a standalo
 
 The parser can be run on a given file in debug mode using to command below. If the file uses fixed format add the `--fixed` flag to the parser as well.
 
-    python /path/to/autocomplete-fortran/python/parse_fortran.py -d --file=/path/to/source_file.f
+    python /path/to/autocomplete-fortran/python/parse_fortran.py -d --files=/path/to/source_file.f
 
 The Atom package install path can be found under the `install` tab of Atom's settings.
